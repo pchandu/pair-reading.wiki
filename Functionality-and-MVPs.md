@@ -6,6 +6,6 @@
 * Submit book user is looking to pair with (start with 20 books to reduce risk of people not finding a pair)
 * Render list of people that are looking for a partner for a specific book
 * User profile show page (books that user is currently reading)
-* BONUS: Integrate zoom meetings
-* BONUS: Integrate google calendar
-* BONUS: inbox/chat functionality
+* Integrate zoom meetings
+* Integrate google calendar
+* Inbox/chat functionality
