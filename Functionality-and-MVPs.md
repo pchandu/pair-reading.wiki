@@ -1,11 +1,19 @@
 # MVPs
 
-* User auth
-* User preferences (availability, notetaking?, casual/hardcore reader, etc.) & user reviews (Kevin and Alex are 5/5 pairing buddies)
-* Browse books (bookIndexContainer)
-* Submit book user is looking to pair with (start with 20 books to reduce risk of people not finding a pair)
-* Render list of people that are looking for a partner for a specific book
-* User profile show page (books that user is currently reading)
-* Integrate zoom meetings
-* Integrate google calendar
-* Inbox/chat functionality
+* User Auth / Choose a book Tutorial
+ * Start with 5 books of different genres, choose 0-5.
+ * Render list of people that are looking for a partner for a specific book
+* Search Bar
+ * Browse books
+* Forums
+ * Make a discussion
+ * Bookclubs / discussions
+  * Calender, books readers
+* Profile Page
+ * Dashboard
+  * Calender
+  * Books Reading
+  * Partners, followed posts etc..
+  * Chatbox
+ * User Preferences
+
